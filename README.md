@@ -126,4 +126,3 @@ Lints all affected projects and attempts to automatically fix issues using Nx.
 - We need translations for our frontend mobile app to avoid hardcoded strings! Find some good library (liker I8next but idk about that on mobile without next.js) Lena did the task about that. Please take care of it in your spare time
 - .env should be setup for a future (We should do the task for it)
 - We should also setup some automatic CLI like github actions in the future! (IT IS A MUST HAVE, NO DISCUSSION)
-# We test frontend on production ONLY <3
